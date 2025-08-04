@@ -169,7 +169,7 @@ Jurisdictions under consideration:
 ---
 
 ## 13. Contact
-**Project Lead:** Kenan Gertsberg  
+**Project Lead & Owner:** Kenan Gertsberg
 **Email:** kenan.akhmedzade@gmail.com  
 **Phone:** +994 50 222 72 77 / +994 55 983 01 84
 
